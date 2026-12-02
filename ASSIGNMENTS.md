@@ -5,7 +5,7 @@ lab notebook header are authoritative when they disagree with this file.** Labs 
 Thursday and due the following Wednesday by Noon, as a pull request from your fork into
 `submissions/<netid>/`. You may drop one lab and one quiz.
 
-Last updated: 2026-11-19.
+Last updated: 2026-11-29.
 
 **Before class Thu Sep 24 (one time):** `conda activate astr457`, then `conda install -c conda-forge "ipykernel=6.31"`, then restart Jupyter. See `INSTALL.txt`.
 
@@ -39,7 +39,7 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | 3 | Thu Oct 22 | start of class; after the midterm; Bayes and MCMC (Days 12-14) |
 | 4 | Thu Nov 5 | 40 min, 20 pts; TA-proctored; no lecture that day (moved from Tue Nov 3). Make up lost points with a page of notes on Jessie Muir's colloquium (Nov 10), due Fri Nov 13 |
 | 5 | Thu Nov 12 | start of class; ABC (Nov 3) and the machine-learning introduction (Nov 10) |
-| 6 | Tue Dec 1 (tentative) | |
+| 6 | Tue Dec 1 | start of class, 15 min; the whole term's toolkit (no transformers or LLMs) |
 
 ## Exams and capstone
 
@@ -49,8 +49,8 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | Midterm take-home due | Wed Oct 14, Noon |
 | Capstone topic chosen with GN | by Tue Oct 20 |
 | Capstone notebook and recorded video due | Mon Dec 7, Noon |
-| Capstone lightning talks, first ten | Thu Dec 3, in class |
-| Capstone lightning talks, remaining ten | Tue Dec 8, in class |
+| Capstone lightning talks, first nine (4 min, work in progress is fine; share your screen on the class Zoom) | Thu Dec 3, in class |
+| Capstone lightning talks, remaining nine | Tue Dec 8, class on Zoom (go.illinois.edu/gsn) |
 | Final take-home posted | Wed Dec 9 |
 | Final take-home due | Tue Dec 15, Noon |
 

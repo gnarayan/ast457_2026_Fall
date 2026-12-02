@@ -911,3 +911,23 @@ Data: `08/data/sdss_sspp_teff_logg.npz` - random 150,000 of 327,260 stars (seed 
 - **day23_rapid_classification_animated.gif**: animation of RAPID classifying a simulated type Ia supernova (object 869) vs days since trigger, from G. Narayan's 2019 talks; RAPID: Muthukrishna, Narayan, Mandel et al. 2019, PASP 131, 118002 (arXiv:1904.00014), the animated form of their Fig. 5.
 - **day23_speagle_weatherbench.png**: learned weather models' 5-day error relative to ECMWF's physics model vs year, cropped from Josh Speagle's (Toronto) SkAI colloquium figure as rebuilt in G. Narayan's 2026 colloquium deck; data WeatherBench (Rasp et al. 2020, 2024) and ECMWF 2025.
 - **day23_bitter_lesson_table.png**: claim -> outcome table (chess, Go, language, vision; quotes and citations as shown), rendered from G. Narayan's 2026 colloquium slide built after Josh Speagle's SkAI colloquium; R. Sutton, "The Bitter Lesson" (2019).
+
+## Day 24 (Tue Dec 1, lecture/15/day24_lecture.ipynb), added 2026-11-29
+- **day24_grades_so_far.png**: course-made, from the TA's grade book (anonymous class histogram and grade weights; no names).
+- **day24_tf_playground_spiral.png**: TensorFlow Playground (playground.tensorflow.org, D. Smilkov & S. Carter; Apache 2.0) screenshot from G. Narayan, ASTR 496 (Fall 2025), week 14.
+- **day24_cs231n_conv_column.png**: CS231n "Convolutional Neural Networks" notes (https://cs231n.github.io/assets/cnn/depthcol.jpeg), © 2015 A. Karpathy, MIT licence. Weight counts (VGG first conv layer 1,728; first fully connected layer 102,760,448) from B. Naul, LSST DSFP Session 2 (2017), IntroToNeuralNetworks, cell 35.
+- **day24_ucurve_textbook.png**: U-shaped risk curve after Belkin, Hsu, Ma & Mandal 2019, PNAS 116, 15849 (arXiv:1812.11118), Fig. 1a, as used in G. Narayan's DARK colloquium (May 2026). Fair use, single cited figure.
+- **day24_belkin2019_fig1.png**, **day24_belkin2019_fig4_mnist.png**: Belkin, Hsu, Ma & Mandal 2019, PNAS 116, 15849 (arXiv:1812.11118), Figs. 1 and 4. arXiv non-exclusive licence; fair use, cited figures.
+- **day24_darc2024_npe_pipeline.png**, **day24_darc2024_at2017gfo.png**: Darc, Bom, Fraga & Kilpatrick 2024, ApJ 971, 82 (arXiv:2311.09471), Figs. 2 and 9. CC BY 4.0.
+- **day24_boyd2026_contamination.png**, **day24_boyd2026_corner.png**, **day24_boyd2026_coverage.png**: Boyd, Autenrieth, Mandel, Grayling et al. 2026 (arXiv:2610.30244), Figs. 6, 7 and E1. CC BY 4.0.
+- **day24_bommasani2021_foundation.png**: Bommasani et al. 2021, "On the Opportunities and Risks of Foundation Models" (arXiv:2108.07258), as used in G. Narayan's DARK colloquium (May 2026). CC BY 4.0.
+- **day24_maven_training.png**: Zhang, Helfer, Gagliano, Mishra-Sharma et al. 2024, "Maven: A Multimodal Foundation Model for Supernova Science" (arXiv:2408.16829), Fig. 2. arXiv non-exclusive licence; fair use, cited figure.
+- **day24_astroclip_fig1.png**: Parker, Lanusse, Golkar, Sarra et al. 2024, "AstroCLIP" (arXiv:2310.03024), Fig. 1. arXiv non-exclusive licence; fair use, cited figure.
+- **day24_seldon_fig2.png**: Wu, O'Brien, Li, Krafczyk et al. 2026, AAAI (arXiv:2603.04392), Fig. 2. arXiv non-exclusive licence; fair use, cited figure.
+- **day24_aion1_fig1.png**: Parker, Lanusse, Shen, Liu et al. 2025, "AION-1" (arXiv:2510.17960), Fig. 1. CC BY 4.0.
+- **day24_ciuca_attention_qkv.png**, **day24_ciuca_attention_heatmap.png**: slides from I. Ciucă, "RNNs and Transformers", LSST DSFP Session 25 (2026), MIT licence (© 2026 LSST-DA DSFP).
+- **day24_vaswani2017_fig1.png**: Vaswani et al. 2017, "Attention Is All You Need" (arXiv:1706.03762), Fig. 1. The paper grants permission to reproduce its figures with attribution in scholarly works.
+- **day24_static_dd_widget.png**: course-made static copy of the Day 24 double-descent widget (random ReLU features on the Nov 19 SDSS DR8 file, `lecture/13/data/day23_sdss_photoz.csv`), p = 100, no weight decay.
+- **day24_mdn_output.png**: course-made illustration of a mixture-density-network output (illustrative numbers).
+- **day24_brown2026_at2017gfo.png**: Brown, Bulla, Peiris, Sarin, Mortlock & Thorp 2026, "Rapid and robust simulation-based inference for kilonovae" (arXiv:2605.13983), Fig. 11. arXiv non-exclusive licence; fair use, cited figure.
+- **day24_argus_array_unc.png**: UNC Research, Argus Array project hero image (https://www.unc.edu/wp-content/uploads/2026/05/ArgusArrayProject_Hero-1200x675.png). Photo: Megan Mendenhall/UNC Research; fair use, colloquium announcement.

@@ -155,7 +155,7 @@ elect to, I'll drop your lowest). Your lowest quiz is likewise dropped.
 worked Jupyter notebook; a recorded 10-minute presentation uploaded to YouTube
 (an unlisted link is fine; turn captions on) and submitted with your notebook
 by Noon on Mon Dec 7; and a 4-minute in-class lightning talk in the final week
-(ten talks per session, Dec 3 and Dec 8). The video carries the depth; the
+(nine talks on Dec 3, nine on Dec 8). The video carries the depth; the
 lightning talk is your elevator pitch, and questions on your capstone are fair
 game in the lightning-talk Q&A. Topics are chosen with me by mid-October. Graduate students taking the 4 credit hour
 option additionally deliver a written survey of how their technique is used in
@@ -353,8 +353,8 @@ substitute or held on Zoom; watch your email for the arrangements each week.
 - **Dec 1, 3** — Large language models and AI agents: how they work, how they
   fail, and verification as a statistical problem, applying everything this
   course taught you to the machine itself (Tue and the first half of Thu).
-  **First ten lightning talks Thu Dec 3; capstone notebooks & videos due Mon
+  **First nine lightning talks Thu Dec 3; capstone notebooks & videos due Mon
   Dec 7 by Noon.**
-- **Dec 8** — Remaining ten lightning talks; course wrap. **Final posted Dec 9.**
+- **Dec 8** *(travel; class on Zoom)* — Remaining nine lightning talks; course wrap. **Final posted Dec 9.**
 - **Dec 15** — Final take-home due by Noon (finals
   period; grades are due to the Registrar Dec 22).
