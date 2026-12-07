@@ -1,0 +1,6 @@
+
+# Capstone data and temporary sampling files
+data/GW150914/*.gwf
+results/GW150914/*.pickle
+results/GW150914/.*.pickle
+results/GW150914/*checkpoint*.png
