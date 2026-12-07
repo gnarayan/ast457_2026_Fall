@@ -1,0 +1,29 @@
+- The Argus Array is an optical telescope array currently under construction, designed to observe the entire accessible sky simultaneously.
+- Traditional telescopes face a trade off between observational depth, sky coverage, and observational frequency.
+- Argus aims to overcome these limitations by combining a large number of smaller optical telescopes.
+- The primary focus is time-domain astronomy, studying astronomical objects and phenomena that change over time.
+- High cadence observations are  useful for detecting short lived astronomical events that conventional surveys may miss.
+
+- Combines 1,200 individual optical telescopes into a single observational system.
+- Creates a 122-gigapixel, 8 meter class survey instrument.
+- Capable of observing approximately 8,000 square degrees of the sky in a single exposure.
+- Reaches an apparent magnitude of 20 with a one minute exposure.
+- Combining multiple exposures allows for the detection of much fainter astronomical sources.
+- Expected to record over 100,000 observational epochs per year across the Northern sky.
+- Generates terabits of imaging data per second, presenting significant computational and data storage challenges.
+- Image subtraction allows for the identification of changes in brightness and the detection of transient sources.
+
+- Multimessenger astronomy: Rapid optical follow up of gravitational wave events and other astronomical triggers within minutes.
+- Exoplanet detection: Monitoring approximately 100 million stars for phenomena such as planet induced gravitational microlensing.
+- Stellar variability: Studying changes in stellar brightness over both short and long timescales.
+- Stellar flares: High observational cadence allows for better characterization of the evolution and duration of flares.
+- Occultations: Detecting temporary decreases in brightness caused by objects passing in front of astronomical sources.
+- Continuous sky monitoring increases the probability of detecting rare and unpredictable astronomical events.
+
+- The Argus Array demonstrates the increasing importance of computational methods, automated detection algorithms, and large-scale data processing in observational astronomy.
+
+Questions
+2. How does Argus complement other large optical surveys, such as the Vera C. Rubin Observatory, particularly in terms of observational depth and cadence?
+3. Given the enormous volume of data generated, how does the processing pipeline distinguish genuine astronomical transients from noise and instrumental artifacts?
+4. Could the high-cadence observations be used to investigate variability in young stellar objects, particularly episodic accretion events in protostellar systems?
+5. What are the primary technical and computational challenges of scaling up an array of this size compared to constructing a single large-aperture telescope? 
