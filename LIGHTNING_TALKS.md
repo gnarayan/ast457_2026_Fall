@@ -20,6 +20,7 @@ Anyone with the link can edit.
 | 4. Ben Hall-Skank | 4. Anuva Ghosalkar |
 | 5. Clay Miner | 5. Matthew Stevenson |
 | 6. Saumya Patel | 6. Chayil Ewing |
-| 7. Jack Haffner | 7. Elina Sharma |
-| 8. Pranavan Rajaratnam | 8. Andrew Steves |
-| 9. Joseph Xu | 9. Austin Mathison |
+| 7. Pranavan Rajaratnam | 7. Elina Sharma |
+| 8. Joseph Xu | 8. Andrew Steves |
+|  | 9. Austin Mathison |
+|  | 10. Jack Haffner (moved from Dec 3) |

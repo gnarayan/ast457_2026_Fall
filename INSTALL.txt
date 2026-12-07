@@ -31,6 +31,10 @@ like R-hat and the effective sample size (added Oct 8; do this even if you
 installed earlier; you need both for the midterm):
 > conda install -c conda-forge pymc arviz
 
+Then add tiktoken, the tokenizer the Day 25 widgets use (added Dec 3; do this
+even if you installed earlier):
+> conda install -c conda-forge tiktoken
+
 `corner` lives on the conda-forge channel, not the default one, which is
 why it needs the `-c conda-forge` flag above. If you'd rather not type that
 flag every time for future packages, see help/condarc-example.txt for a
